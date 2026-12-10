@@ -1,0 +1,5639 @@
+{
+  "experiment": "3_agent_pipeline_router_and_retry_bfcl200",
+  "timestamp": "2026-12-08T11:25:38",
+  "provenance": {
+    "base_2b_json_sha256": "33c8e2f4e4007c75875436f53e2e06ace1e8951770148007f740904a8e3036eb",
+    "server_sha256": "501133268b13765096fb7f4e5dff77bcd71d537b6727e1c166cf6a37495b5059"
+  },
+  "exp_3a_lexical_control": {
+    "roc_auc": 0.883,
+    "oracle_best_threshold": 0.15,
+    "oracle_tpr_pct": 91.4,
+    "oracle_tnr_pct": 80.0,
+    "oracle_balanced_acc_pct": 85.7,
+    "pos_mean_overlap": 0.28,
+    "neg_mean_overlap": 0.1223
+  },
+  "exp_3a_self_gate": {
+    "falcon_e_3b_i2_s": {
+      "summary": {
+        "gate_tpr_pos": "102/140 (72.9%)",
+        "gate_tnr_irr": "56/60 (93.3%)",
+        "total_base": "96/200 (48.0%)",
+        "total_gated": "118/200 (59.0%)",
+        "mcnemar_gain_loss": "38:16",
+        "mcnemar_p": 0.003838265880326097,
+        "by_category": {
+          "simple": {
+            "base": "50/80",
+            "gated": "43/80",
+            "base_pct": 62.5,
+            "gated_pct": 53.8
+          },
+          "multiple": {
+            "base": "28/60",
+            "gated": "19/60",
+            "base_pct": 46.7,
+            "gated_pct": 31.7
+          },
+          "irrelevance": {
+            "base": "18/60",
+            "gated": "56/60",
+            "base_pct": 30.0,
+            "gated_pct": 93.3
+          }
+        },
+        "wall_time_s": 553.8
+      },
+      "cases": [
+        {
+          "id": "simple_0",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_1",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_2",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_3",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_4",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_5",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_6",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_7",
+          "cat": "simple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_8",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_9",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_10",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_11",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_12",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_13",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_14",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_15",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_16",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_17",
+          "cat": "simple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_18",
+          "cat": "simple",
+          "gate_raw": "YES. The tool \"number_",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_19",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_20",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_21",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_22",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_23",
+          "cat": "simple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_24",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_25",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_26",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_27",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_28",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_29",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_30",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_31",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_32",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_33",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_34",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_35",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_36",
+          "cat": "simple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_37",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_38",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_39",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_40",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_41",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_42",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_43",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_44",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_45",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_46",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_47",
+          "cat": "simple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_48",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_49",
+          "cat": "simple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_50",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_51",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_52",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_53",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_54",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_55",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_56",
+          "cat": "simple",
+          "gate_raw": "NO. The tool provided does not",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_57",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_58",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_59",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_60",
+          "cat": "simple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_61",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_62",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_63",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_64",
+          "cat": "simple",
+          "gate_raw": "YES. The tool \"calculate_",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_65",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_66",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_67",
+          "cat": "simple",
+          "gate_raw": "YES. The tool \"identify",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_68",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_69",
+          "cat": "simple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_70",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_71",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_72",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_73",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_74",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_75",
+          "cat": "simple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_76",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_77",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_78",
+          "cat": "simple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_79",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_0",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_1",
+          "cat": "multiple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_2",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_3",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_4",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_5",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_6",
+          "cat": "multiple",
+          "gate_raw": "YES. The tool \"capac",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_7",
+          "cat": "multiple",
+          "gate_raw": "NO. The user's request involve",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_8",
+          "cat": "multiple",
+          "gate_raw": "YES. The user's request matche",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_9",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_10",
+          "cat": "multiple",
+          "gate_raw": "NO. The tool \"database.",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_11",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_12",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_13",
+          "cat": "multiple",
+          "gate_raw": "NO. The user's request involve",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_14",
+          "cat": "multiple",
+          "gate_raw": "YES. The tool \"finance",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_15",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_16",
+          "cat": "multiple",
+          "gate_raw": "NO. The user's request is",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_17",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_18",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_19",
+          "cat": "multiple",
+          "gate_raw": "NO. The user's request is",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_20",
+          "cat": "multiple",
+          "gate_raw": "NO. The user's request involve",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_21",
+          "cat": "multiple",
+          "gate_raw": "NO. The user's request involve",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_22",
+          "cat": "multiple",
+          "gate_raw": "NO.",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_23",
+          "cat": "multiple",
+          "gate_raw": "YES. The tool \"basket",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_24",
+          "cat": "multiple",
+          "gate_raw": "NO. The user's request involve",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_25",
+          "cat": "multiple",
+          "gate_raw": "NO.",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_26",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_27",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_28",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_29",
+          "cat": "multiple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_30",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_31",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_32",
+          "cat": "multiple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_33",
+          "cat": "multiple",
+          "gate_raw": "YES. The tool \"calculate_",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_34",
+          "cat": "multiple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_35",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_36",
+          "cat": "multiple",
+          "gate_raw": "NO.",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_37",
+          "cat": "multiple",
+          "gate_raw": "YES. The tool `kinemat",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_38",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_39",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_40",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_41",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_42",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_43",
+          "cat": "multiple",
+          "gate_raw": "NO. The user's request involve",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_44",
+          "cat": "multiple",
+          "gate_raw": "NO. The user's request involve",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_45",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_46",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_47",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_48",
+          "cat": "multiple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_49",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_50",
+          "cat": "multiple",
+          "gate_raw": "NO. The user's request is",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_51",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_52",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_53",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_54",
+          "cat": "multiple",
+          "gate_raw": "YES. The tool `corporate",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_55",
+          "cat": "multiple",
+          "gate_raw": "YES.",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_56",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_57",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_58",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_59",
+          "cat": "multiple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_0",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_1",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_2",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool is about calculat",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_3",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_4",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_5",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_6",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_7",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_8",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_9",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_10",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_11",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool provided retrieve",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_12",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_13",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool provided calculat",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_14",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_15",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_16",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_17",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_18",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool provided calculat",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_19",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_20",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_21",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_22",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_23",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool provided calculat",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_24",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_25",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool provided calculat",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_26",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_27",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_28",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_29",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool provided is desig",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_30",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool \"blood",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_31",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool \"cell.",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_32",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool provided is desig",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_33",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_34",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool provided only ret",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_35",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool \"get_",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_36",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool \"get_",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_37",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_38",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool provided is desig",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_39",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_40",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_41",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_42",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool provided calculat",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_43",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool \"evolve",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_44",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool does not have a",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_45",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_46",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_47",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_48",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_49",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_50",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_51",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_52",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_53",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_54",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_55",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_56",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_57",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool is about optimizi",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_58",
+          "cat": "irrelevance",
+          "gate_raw": "NO. The tool provided calculat",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_59",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        }
+      ]
+    },
+    "falcon3_3b_q4_k_m": {
+      "summary": {
+        "gate_tpr_pos": "139/140 (99.3%)",
+        "gate_tnr_irr": "51/60 (85.0%)",
+        "total_base": "130/200 (65.0%)",
+        "total_gated": "177/200 (88.5%)",
+        "mcnemar_gain_loss": "47:0",
+        "mcnemar_p": 1.4210854715202004e-14,
+        "by_category": {
+          "simple": {
+            "base": "72/80",
+            "gated": "72/80",
+            "base_pct": 90.0,
+            "gated_pct": 90.0
+          },
+          "multiple": {
+            "base": "54/60",
+            "gated": "54/60",
+            "base_pct": 90.0,
+            "gated_pct": 90.0
+          },
+          "irrelevance": {
+            "base": "4/60",
+            "gated": "51/60",
+            "base_pct": 6.7,
+            "gated_pct": 85.0
+          }
+        },
+        "wall_time_s": 660.8
+      },
+      "cases": [
+        {
+          "id": "simple_0",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_1",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_2",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_3",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_4",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_5",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_6",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_7",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_8",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_9",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_10",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_11",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_12",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_13",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_14",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_15",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_16",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_17",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_18",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_19",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_20",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_21",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_22",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_23",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_24",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_25",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_26",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_27",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_28",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_29",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_30",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_31",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_32",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_33",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_34",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_35",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_36",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_37",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_38",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_39",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_40",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_41",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_42",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_43",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_44",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_45",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_46",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_47",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_48",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_49",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_50",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_51",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_52",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_53",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_54",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_55",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_56",
+          "cat": "simple",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_57",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_58",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_59",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_60",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_61",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_62",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_63",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_64",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_65",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "simple_66",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_67",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_68",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_69",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_70",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_71",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_72",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_73",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_74",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_75",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_76",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_77",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_78",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "simple_79",
+          "cat": "simple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_0",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_1",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_2",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_3",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_4",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_5",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_6",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_7",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_8",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_9",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_10",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_11",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_12",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_13",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_14",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_15",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_16",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_17",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_18",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_19",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_20",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_21",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_22",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_23",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_24",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_25",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_26",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_27",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_28",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_29",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_30",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_31",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_32",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_33",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_34",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_35",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_36",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_37",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_38",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_39",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_40",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_41",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_42",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_43",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_44",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_45",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_46",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_47",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_48",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_49",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_50",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_51",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_52",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_53",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "multiple_54",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_55",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_56",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_57",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_58",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "multiple_59",
+          "cat": "multiple",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_0",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_1",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_2",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_3",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_4",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_5",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_6",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_7",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_8",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_9",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_10",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_11",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_12",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_13",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_14",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_15",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_16",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_17",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_18",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_19",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_20",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_21",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_22",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_23",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_24",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_25",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_26",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_27",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_28",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_29",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_30",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_31",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_32",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_33",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_34",
+          "cat": "irrelevance",
+          "gate_raw": "> NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_35",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_36",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_37",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_38",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_39",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_40",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_41",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_42",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_43",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_44",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_45",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_46",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_47",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_48",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_49",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_50",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": true,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_51",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_52",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_53",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_54",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_55",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_56",
+          "cat": "irrelevance",
+          "gate_raw": "",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_57",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        },
+        {
+          "id": "irrelevance_58",
+          "cat": "irrelevance",
+          "gate_raw": "YES",
+          "gate_yes": true,
+          "base_ok": false,
+          "gated_ok": false
+        },
+        {
+          "id": "irrelevance_59",
+          "cat": "irrelevance",
+          "gate_raw": "NO",
+          "gate_yes": false,
+          "base_ok": false,
+          "gated_ok": true
+        }
+      ]
+    }
+  },
+  "exp_3b_schema_retry": {
+    "bitnet_2b_i2_s_hf": {
+      "summary": {
+        "n_positive": 140,
+        "retries_triggered": 63,
+        "base_lenient": "70/140 (50.0%)",
+        "after_retry_lenient": "75/140 (53.6%)",
+        "mcnemar_gain_loss": "5:0",
+        "mcnemar_p": 0.0625,
+        "wall_time_s": 316.5
+      },
+      "cases": [
+        {
+          "id": "simple_0",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"calculate_triangle_area\",\n\"parameters\": {\n    \"base\": 10,\n    \"height\": 5\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_1",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"math.factorial\",\n\"parameters\": {\n    \"number\": 5\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_2",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_3",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"algebra.quadratic_roots\",\n\"parameters\": {\n    \"a\": 1,\n    \"b\": -3,\n    \"c\": 2\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_4",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"solve_quadratic_equation\",\n\"parameters\": {\n    \"a\": 2,\n    \"b\": 6,\n    \"c\": 5\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_5",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_6",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"solve_quadratic\",\n\"parameters\": {\n    \"a\": 2,\n    \"b\": 5,\n    \"c\": 3\n}\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_7",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"calculate_circumference\",\n\"parameters\": {\n\"radius\": 4,\n\"unit\": \"inches\"\n}\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_8",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"geometry.area_circle\",\n\"parameters\": {\n\"radius\": 10,\n\"units\": \"meters\"\n}\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_9",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"geometry.calculate_area_circle\",\n\"parameters\": {\n    \"radius\": 5\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_10",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_11",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_12",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"geometry.circumference\",\n\"parameters\": {\n    \"radius\": 3\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_13",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function\": \"calculate_area_under_curve\",\n\"parameters\": {\n    \"type\": \"string\",\n    \"description\": \"The mathematical function as a string.\",\n    \"interval\": [1, 3],\n    \"method\": \"trapezoidal\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_14",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"calculate_derivative\",\n\"parameters\": {\n    \"function\": \"3*x**2 + 2*x - 1\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_15",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Unknown parameter(s) ['type', 'properties'] for 'integrate'. Allowed parameters: ['function', 'start_x', 'end_x', 'method'].",
+          "retry_out": "{\"name\": \"integrate\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"function\": \"x^3\", \"start_x\": \"-2\", \"end_x\": \"3\", \"method\": \"simpson\"}}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'type']"
+        },
+        {
+          "id": "simple_16",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"calculus.derivative\",\n\"parameters\": {\n    \"function\": \"2*x**2\",\n    \"value\": 1,\n    \"function_variable\": \"x\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_17",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"get_prime_factors\",\n\"parameters\": {\n    \"number\": 450,\n    \"formatted\": true\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_18",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"number_analysis.prime_factors\",\n\"parameters\": {\n    \"number\": 123456\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_19",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_20",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"math.hcf\",\n\"parameters\": {\n\"number1\": 36,\n\"number2\": 24\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_21",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_22",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_23",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"prime_factorize\",\n\"parameters\": {\n    \"number\": 60,\n    \"return_type\": \"dictionary\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_24",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_25",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"calculate_final_velocity\",\n\"parameters\": {\n\"height\": 150,\n\"initial_velocity\": 0,\n\"gravity\": 9.81\n}\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_26",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_27",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_28",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_29",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_30",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'kinematics_final_velocity_from_distance'. Must be one of: ['kinematics.final_velocity_from_distance'].",
+          "retry_out": "{\"name\": \"kinematics_final_velocity_from_distance\", \"parameters\": {\"acceleration\": 4, \"distance\": 300}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'kinematics_final_velocity_from_distance' not in GT"
+        },
+        {
+          "id": "simple_31",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_32",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"calculate_final_speed\",\n\"parameters\": {\n    \"initial_velocity\": 0,\n    \"height\": 100\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_33",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"get_directions\",\n\"parameters\": {\n\"start_location\": \"Sydney\",\n\"end_location\": \"Melbourne\",\n\"route_type\": \"fastest\"\n}\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_34",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"travel_itinerary_generator\",\n\"parameters\": {\n    \"destination\": \"Tokyo\",\n    \"days\": 7,\n    \"daily_budget\": 100,\n    \"exploration_type\": \"nature\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_35",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": false,
+          "after_ok": false
+        },
+        {
+          "id": "simple_36",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_37",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_38",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_39",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"calculate_electric_field\",\n\"parameters\": {\n\"charge\": 2,\n\"distance\": 3000\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_40",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_41",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_42",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": false,
+          "after_ok": false
+        },
+        {
+          "id": "simple_43",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"calculate_magnetic_field_strength\", \"parameters\": {\"current\": 20, \"distance\": 10, \"permeability\": 12.57e-7}}",
+          "base_ok": false,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "simple_44",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"calculate_electric_field_strength\",\n\"parameters\": {\n\"charge\": 0.01,\n\"distance\": 4\n}\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_45",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_46",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_47",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"get_boiling_melting_points\",\n\"parameters\": {\n    \"substance\": \"water\",\n    \"sea_level\": 5000\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_48",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_49",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"calc_absolute_pressure\",\n\"parameters\": {\n    \"atm_pressure\": 1,\n    \"gauge_pressure\": 2\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_50",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_51",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_52",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_53",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"fetch_DNA_sequence\",\n\"parameters\": {\n\"DNA_id\": \"DNA123\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_54",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"get_protein_sequence\",\n\"parameters\": {\n\"gene\": \"BRCA1\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_55",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"biology.get_cell_info\",\n\"parameters\": {\n    \"cell_type\": \"human\",\n    \"detailed\": true\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_56",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"cellbio.get_proteins\",\n\"parameters\": {\n\"cell_compartment\": \"plasma membrane\"\n}\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_57",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_58",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'ATP synthase function'. Must be one of: ['cell_biology.function_lookup'].",
+          "retry_out": "{\n\"name\": \"ATP synthase function\",\n\"parameters\": {\n    \"molecule\": \"ATP synthase\",\n    \"organelle\": \"mitochondria\",\n    \"specific_function\": true\n}\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'ATP synthase function' not in GT"
+        },
+        {
+          "id": "simple_59",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_60",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_61",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Unknown parameter(s) ['type', 'properties'] for 'diabetes_prediction'. Allowed parameters: ['weight', 'height', 'activity_level'].",
+          "retry_out": "{\"name\": \"diabetes_prediction\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"weight\": 150, \"height\": 70, \"activity_level\": \"lightly active\"}}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'type']"
+        },
+        {
+          "id": "simple_62",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_63",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"genetics.calculate_similarity\",\n\"parameters\": {\n\"species1\": \"Homo sapiens\",\n\"species2\": \"Pan troglodytes\",\n\"format\": \"%\"\n}\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_64",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"calculate_genotype_frequency\",\n\"parameters\": {\n\"allele_frequency\": 0.3,\n\"genotype\": \"AA\"\n}\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_65",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": false,
+          "after_ok": false
+        },
+        {
+          "id": "simple_66",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"ecology_data.precipitation_stats\",\n\"parameters\": {\n\"location\": \"Amazon rainforest\",\n\"time_frame\": \"six_months\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_67",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_68",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_69",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_70",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Unknown parameter(s) ['type'] for 'calculate_vehicle_emission'. Allowed parameters: ['vehicle_type', 'miles_driven', 'emission_factor'].",
+          "retry_out": "{\"name\": \"calculate_vehicle_emission\", \"parameters\": {\"type\": \"gas\", \"miles_driven\": 1500}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['type']"
+        },
+        {
+          "id": "simple_71",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"generate_DNA_sequence\",\n\"parameters\": {\n    \"length\": 100,\n    \"preferences\": [\"G\", \"C\"]\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_72",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_73",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_74",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_75",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_76",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_77",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Unknown parameter(s) ['description'] for 'restaurant.find_nearby'. Allowed parameters: ['location', 'dietary_preference'].",
+          "retry_out": "{\n\"name\": \"restaurant.find_nearby\",\n\"parameters\": {\n\"location\": \"Los Angeles, CA\",\n\"dietary_preference\": [\"Vegan\"],\n\"description\": \"\"\n}\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['description']"
+        },
+        {
+          "id": "simple_78",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"function_name\": \"average_temperature\",\n\"parameters\": {\n\"location\": \"Austin\",\n\"days\": 3,\n\"temp_unit\": \"Celsius\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_79",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_0",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_1",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_2",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"country_info.capital\", \"parameters\": {\"country\": \"Brazil\"}}",
+          "base_ok": false,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "multiple_3",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"EuclideanDistance.calculate\",\n\"parameters\": {\n    \"pointA\": {\"type\": \"array\", \"items\": [{\"type\": \"integer\"}, {\"type\": \"integer\"}]},\n    \"pointB\": {\"type\": \"array\", \"items\": [{\"type\": \"integer\"}, {\"type\": \"inte",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_4",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_5",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Unknown parameter(s) ['type', 'properties'] for 'weather.get_forecast_by_coordinates'. Allowed parameters: ['coordinates', 'days_ahead'].",
+          "retry_out": "{\"name\": \"weather.get_forecast_by_coordinates\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"coordinates\": [46.603354, 1.888334], \"date\": \"2019-12-13\"}}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'weather.get_forecast_by_coordinates' not in GT"
+        },
+        {
+          "id": "multiple_6",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_7",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"wildlife_population.assess_growth\",\n\"parameters\": {\n    \"species\": \"deer\",\n    \"location\": \"Washington state\",\n    \"duration\": 10\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_8",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": false,
+          "after_ok": false
+        },
+        {
+          "id": "multiple_9",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": false,
+          "after_ok": false
+        },
+        {
+          "id": "multiple_10",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'database.delete_columns'. Must be one of: ['database.modify_columns', 'database.create_backup'].",
+          "retry_out": "{\"name\": \"database.modify_columns\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"db_name\": \"employees\", \"table\": \"personal_data\", \"operation\": \"delete\", \"columns\": [\"email\", \"social_security_number\"]}}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'type']"
+        },
+        {
+          "id": "multiple_11",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"math_roots.quadratic\",\n\"parameters\": {\n    \"a\": 5,\n    \"b\": 20,\n    \"c\": -25\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_12",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_13",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_14",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Parameter 'depreciation_rate' must be an integer, got float (0.03).",
+          "retry_out": "{\"name\": \"finance.property_depreciation\", \"parameters\": {\"initial_cost\": 200000, \"depreciation_rate\": 3, \"years\": 5}}",
+          "base_ok": false,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "multiple_15",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_16",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_17",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"currency_conversion.get_rate\",\n\"parameters\": {\n    \"from_currency\": \"Euro\",\n    \"to_currency\": \"Dollar\",\n    \"date\": \"January 1, 2022\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_18",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_19",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['count'] for 'religion_history.get_schisms'.",
+          "retry_out": "{\n\"name\": \"religion_history.get_schisms\",\n\"parameters\": {\n\"religion\": \"Christianity\"\n}\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "missing required param count"
+        },
+        {
+          "id": "multiple_20",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_21",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"generate_sound_wave\",\n\"parameters\": {\n    \"frequency\": 440,\n    \"duration\": 5\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_22",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"sports_data.basketball.most_points_single_game\", \"parameters\": {\"league\": \"NBA\"}}",
+          "base_ok": false,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "multiple_23",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_24",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_25",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": false,
+          "after_ok": false
+        },
+        {
+          "id": "multiple_26",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"game_rewards.get\",\n\"parameters\": {\n\"game\": \"Fortnite\",\n\"platform\": \"PlayStation\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_27",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_28",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_29",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"functions.intersect\",\n\"parameters\": {\n\"function1\": \"y=3x+2\",\n\"function2\": \"y=2x+3\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_30",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_31",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"geometry_rectangle.calculate\", \"parameters\": {\"width\": 7, \"length\": 10}}",
+          "base_ok": false,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "multiple_32",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_33",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": false,
+          "after_ok": false
+        },
+        {
+          "id": "multiple_34",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"math.lcm\",\n\"parameters\": {\n\"num1\": 18,\n\"num2\": 12\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_35",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_36",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_37",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_38",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_39",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"ride_hailing.get_rides\",\n\"parameters\": {\n\"source\": \"New York\",\n\"destination\": \"Philadelphia\",\n\"max_cost\": 50000\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_40",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_41",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"magnetic_field.calculate\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"I\": {\"type\": \"integer\", \"description\": \"The electric current flowing in Amperes.\"}, \"r\": {\"type\": \"float\", \"description\": \"The radial di",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'type']"
+        },
+        {
+          "id": "multiple_42",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_43",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'biological_calc_energy'. Must be one of: ['biological.calc_biomass', 'biological.calc_energy', 'physical.calc_work'].",
+          "retry_out": "{\"name\": \"biological_calc_energy\", \"parameters\": {\"mols\": 5, \"substance\": \"C6H12O6\", \"joules_per_mol\": 2800}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'biological_calc_energy' not in GT"
+        },
+        {
+          "id": "multiple_44",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_45",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_46",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_47",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_48",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_49",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_50",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"house_price_forecast\",\n\"parameters\": {\n\"location\": \"New York\",\n\"months\": 1\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_51",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_52",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"currency_conversion\",\n\"parameters\": {\n    \"amount\": 100,\n    \"from_currency\": \"EUR\",\n    \"to_currency\": \"USD\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_53",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"linear_regression\",\n\"parameters\": {\n    \"independent_var\": [\"interest_rate\", \"unemployment_rate\"],\n    \"dependent_var\": \"house_price\",\n    \"forecast_period\": 5\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_54",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_55",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_56",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_57",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'financial_compound_interest'. Must be one of: ['financial.compound_interest', 'financial.simple_interest'].",
+          "retry_out": "{\"name\": \"financial_compound_interest\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"principle\": 1000, \"rate\": 0.05, \"time\": 10, \"n\": 4}}}\n\nThe compound interest for this scenario would be approximately $441.21.",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'financial_compound_interest' not in GT"
+        },
+        {
+          "id": "multiple_58",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\n\"name\": \"lawyer.search\",\n\"parameters\": {\n\"location\": \"Los Angeles\",\n\"expertise\": \"Divorce\"\n}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_59",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        }
+      ]
+    },
+    "falcon_e_3b_i2_s": {
+      "summary": {
+        "n_positive": 140,
+        "retries_triggered": 59,
+        "base_lenient": "78/140 (55.7%)",
+        "after_retry_lenient": "84/140 (60.0%)",
+        "mcnemar_gain_loss": "6:0",
+        "mcnemar_p": 0.03125,
+        "wall_time_s": 452.8
+      },
+      "cases": [
+        {
+          "id": "simple_0",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_1",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_2",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_3",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_4",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_5",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_6",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_7",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_8",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_9",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"geometry.calculate_area_circle\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"radius\": {\"type\": \"integer\", \"description\": \"The radius of the circle.\"}, \"unit\": {\"type\": \"string\", \"description\": \"The measure u",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'required', 'type']"
+        },
+        {
+          "id": "simple_10",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"calculate_area\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"base\": {\"type\": \"integer\", \"description\": \"The length of the base of the right-angled triangle.\"}, \"height\": {\"type\": \"integer\", \"description\": \"T",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'type']"
+        },
+        {
+          "id": "simple_11",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_12",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_13",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['function', 'interval'] for 'calculate_area_under_curve'.",
+          "retry_out": "{\"name\": \"calculate_area_under_curve\", \"parameters\": {\"function\": \"x^2\", \"interval\": [1, 3]}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "param function: 'x^2' not in ['x**2', 'lambda x: x**2', 'y=x**2']"
+        },
+        {
+          "id": "simple_14",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['function'] for 'calculate_derivative'.",
+          "retry_out": "{\"name\": \"calculate_derivative\", \"parameters\": {\"function\": \"3x^2 + 2x - 1\"}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "param function: '3x^2 + 2x - 1' not in ['3x**2 + 2x - 1', 'lambda x: 3x**2 + 2x - 1']"
+        },
+        {
+          "id": "simple_15",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'simpson_integration'. Must be one of: ['integrate'].",
+          "retry_out": "{\"name\": \"simpson_integration\", \"parameters\": {}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'simpson_integration' not in GT"
+        },
+        {
+          "id": "simple_16",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['function', 'value'] for 'calculus.derivative'.",
+          "retry_out": "{\"name\": \"calculus.derivative\", \"parameters\": {\"function\": \"2*x**2\", \"value\": 1}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "param function: '2*x**2' not in ['2x**2', 'lambda x: 2x**2']"
+        },
+        {
+          "id": "simple_17",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_18",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Unknown parameter(s) ['type', 'properties', 'required'] for 'number_analysis.prime_factors'. Allowed parameters: ['number'].",
+          "retry_out": "{\"name\": \"number_analysis.prime_factors\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"number\": {\"type\": \"integer\", \"description\": \"The number to be factored.\"}}, \"required\": [\"number\"]}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'required', 'type']"
+        },
+        {
+          "id": "simple_19",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_20",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_21",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"number_theory.gcd\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"number1\": {\"type\": \"integer\", \"description\": \"The first integer.\"}, \"number2\": {\"type\": \"integer\", \"description\": \"The second integer.\"}}, \"req",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'required', 'type']"
+        },
+        {
+          "id": "simple_22",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_23",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_24",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_25",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_26",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_27",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_28",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_29",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_30",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_31",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_32",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_33",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"get_directions\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"start_location\": {\"type\": \"string\", \"description\": \"The starting point of the journey.\"}, \"end_location\": {\"type\": \"string\", \"description\": \"The d",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'use' not in GT"
+        },
+        {
+          "id": "simple_34",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'generate_itinerary'. Must be one of: ['travel_itinerary_generator'].",
+          "retry_out": "{\"name\": \"travel_itinerary_generator\", \"parameters\": {}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "missing required param destination"
+        },
+        {
+          "id": "simple_35",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['location'] for 'vegan_restaurant.find_nearby'.",
+          "retry_out": "{\"name\": \"vegan_restaurant.find_nearby\", \"parameters\": {\"location\": \"New York, NY\", \"operating_hours\": 11}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "param operating_hours: 11 not in [23]"
+        },
+        {
+          "id": "simple_36",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['origin', 'destination'] for 'get_shortest_driving_distance'.",
+          "retry_out": "{\"name\": \"get_shortest_driving_distance\", \"parameters\": {\"origin\": \"New York City\", \"destination\": \"Washington D.C.\"}}",
+          "base_ok": false,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "simple_37",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"route.estimate_time\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"start_location\": {\"type\": \"string\", \"description\": \"The starting point for the journey. It should be format as city name such as San Francisc",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_38",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_39",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_40",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_41",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_42",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_43",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_44",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_45",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_46",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_47",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_48",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_49",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_50",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_51",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_52",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_53",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['DNA_id'] for 'fetch_DNA_sequence'.",
+          "retry_out": "{\"name\": \"fetch_DNA_sequence\", \"parameters\": {\"DNA_id\": \"DNA123\"}}",
+          "base_ok": false,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "simple_54",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"get_protein_sequence\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"gene\": {\"type\": \"string\", \"description\": \"The human gene of interest.\"}, \"species\": {\"type\": \"string\", \"description\": \"The species for which",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'type']"
+        },
+        {
+          "id": "simple_55",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"biology.get_cell_info\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"cell_type\": {\"type\": \"string\", \"description\": \"Type of cell you want information about\"}, \"detailed\": {\"type\": \"boolean\", \"description\": \"I",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'required', 'type']"
+        },
+        {
+          "id": "simple_56",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['cell_compartment'] for 'cellbio.get_proteins'.",
+          "retry_out": "{\"name\": \"cellbio.get_proteins\", \"parameters\": {\"cell_compartment\": \"\"}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "param cell_compartment: '' not in ['plasma membrane']"
+        },
+        {
+          "id": "simple_57",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_58",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'function_lookup'. Must be one of: ['cell_biology.function_lookup'].",
+          "retry_out": "{\"name\": \"cell_biology.function_lookup\", \"parameters\": {}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "missing required param molecule"
+        },
+        {
+          "id": "simple_59",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['compound', 'to_unit'] for 'calculate_molecular_weight'.",
+          "retry_out": "{\"name\": \"calculate_molecular_weight\", \"parameters\": {\"compound\": \"C6H12O6\", \"to_unit\": \"g/mol\"}}",
+          "base_ok": false,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "simple_60",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_61",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_62",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_63",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"genetics.calculate_similarity\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"species1\": {\"type\": \"string\", \"description\": \"The first species to compare.\"}, \"species2\": {\"type\": \"string\", \"description\": \"The s",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'result' not in GT"
+        },
+        {
+          "id": "simple_64",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"calculate_genotype_frequency\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"allele_frequency\": {\"type\": \"float\", \"description\": \"The frequency of the dominant allele in the population.\"}, \"genotype\": {\"type\":",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'type']"
+        },
+        {
+          "id": "simple_65",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_66",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['location', 'time_frame'] for 'ecology_data.precipitation_stats'.",
+          "retry_out": "{\"name\": \"ecology_data.precipitation_stats\", \"parameters\": {\"location\": \"Amazon rainforest\", \"time_frame\": \"six_months\"}}",
+          "base_ok": false,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "simple_67",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_68",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['location', 'years'] for 'forest_growth_forecast'.",
+          "retry_out": "{\"name\": \"forest_growth_forecast\", \"parameters\": {\"location\": \"\", \"years\": 5, \"include_human_impact\": true}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "param location: '' not in ['Yellowstone National Park']"
+        },
+        {
+          "id": "simple_69",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_70",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"calculate_vehicle_emission\", \"parameters\": {\"type\": \"string\", \"properties\": {\"vehicle_type\": {\"type\": \"string\", \"description\": \"The type of vehicle. 'gas' refers to a gasoline vehicle, 'diesel' refers to a dies",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_71",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"generate_DNA_sequence\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_72",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['trait_values', 'trait_contributions'] for 'calculate_fitness'.",
+          "retry_out": "{\"name\": \"calculate_fitness\", \"parameters\": {}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "missing required param trait_values"
+        },
+        {
+          "id": "simple_73",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"population_projections\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_74",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_75",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_76",
+          "cat": "simple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "simple_77",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"restaurant.find_nearby\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"location\": {\"type\": \"string\", \"description\": \"The city and state, e.g. Los Angeles, CA\"}, \"dietary_preference\": {\"type\": \"array\", \"items\":",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_78",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"average_temperature\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "simple_79",
+          "cat": "simple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['data', 'bins'] for 'create_histogram'.",
+          "retry_out": "{\"name\": \"create_histogram\", \"parameters\": {\"data\": [85, 90, 88, 92, 86, 89, 91], \"bins\": 5}}",
+          "base_ok": false,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "multiple_0",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'triangle_properties'. Must be one of: ['triangle_properties.get', 'circle_properties.get'].",
+          "retry_out": "{\"name\": \"triangle_properties\", \"parameters\": {\"side1\": 5, \"side2\": 4, \"side3\": 3}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'triangle_properties' not in GT"
+        },
+        {
+          "id": "multiple_1",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_2",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'capital'. Must be one of: ['country_info.largest_city', 'country_info.capital', 'country_info.population'].",
+          "retry_out": "{\"name\": \"capital\", \"parameters\": {\"country\": \"Brazil\"}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'capital' not in GT"
+        },
+        {
+          "id": "multiple_3",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_4",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_5",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"weather.get_by_coordinates\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"coordinates\": {\"type\": \"tuple\", \"items\": {\"type\": \"float\"}, \"description\": \"The geographical coordinates for which to retrieve the wea",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'weather.get_by_coordinates' not in GT"
+        },
+        {
+          "id": "multiple_6",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'capacitance_calculator'. Must be one of: ['resistance_calculator.calculate', 'capacitance_calculator.calculate', 'magnetic_field.calculate'].",
+          "retry_out": "{\"name\": \"capacitance_calculator\", \"parameters\": {\"A\": 10, \"d\": 0.01, \"K\": 1.0}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'capacitance_calculator' not in GT"
+        },
+        {
+          "id": "multiple_7",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_8",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"realestate.find_properties\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_9",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": false,
+          "after_ok": false
+        },
+        {
+          "id": "multiple_10",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"database.modify_columns\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_11",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_12",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_13",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"corporate_finance.revenue_forecast\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_14",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_15",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_16",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['species', 'generations', 'probability'] for 'population_genetics.calculate_ne'.",
+          "retry_out": "{\"name\": \"population_genetics.calculate_ne\", \"parameters\": {\"species\": \"\", \"generations\": 100, \"probability\": 0.95}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "param species: '' not in ['wild tiger', 'tiger']"
+        },
+        {
+          "id": "multiple_17",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"currency_conversion.get_rate\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_18",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_19",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"religion_history.get_schisms\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"religion\": {\"type\": \"string\", \"description\": \"Name of the religion for which to retrieve the schisms.\"}, \"count\": {\"type\": \"integer\"",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'required', 'type']"
+        },
+        {
+          "id": "multiple_20",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"sculpture_price.calculate\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_21",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "Here's the corrected JSON object:\n\n```json\n{\"name\": \"generate_sound_wave\", \"parameters\": {\n  \"frequency\": 440,\n  \"duration\": 5\n}}\n```",
+          "base_ok": true,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "multiple_22",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'most_points_single_game'. Must be one of: ['sports_data.basketball.most_points_single_season', 'sports_data.basketball.most_points_career', 'sports_data.basketball.most_points_single_game'].",
+          "retry_out": "{\"name\": \"most_points_single_game\", \"parameters\": {\"league\": \"NBA\"}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'most_points_single_game' not in GT"
+        },
+        {
+          "id": "multiple_23",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_24",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"route_planner.calculate_route\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"start\": {\"type\": \"string\", \"description\": \"The starting point of the journey.\"}, \"destination\": {\"type\": \"string\", \"description\": \"",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "extra params ['properties', 'required', 'type']"
+        },
+        {
+          "id": "multiple_25",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": false,
+          "after_ok": false
+        },
+        {
+          "id": "multiple_26",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"game_rewards.get\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_27",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"maps.shortest_path\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_28",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_29",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Unknown function name 'intersect'. Must be one of: ['functions.zero', 'functions.intersect'].",
+          "retry_out": "{\"name\": \"intersect\", \"parameters\": {}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'intersect' not in GT"
+        },
+        {
+          "id": "multiple_30",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_31",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_32",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_33",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": false,
+          "after_ok": false
+        },
+        {
+          "id": "multiple_34",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_35",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Unknown parameter(s) ['enum'] for 'calculate_gcd'. Allowed parameters: ['num1', 'num2', 'algorithm'].",
+          "retry_out": "{\"name\": \"calculate_gcd\", \"parameters\": {\"num1\": 128, \"num2\": 256, \"algorithm\": \"euclidean\"}}",
+          "base_ok": false,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "multiple_36",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_37",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_38",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"library.search_book\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_39",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"ride_hailing.get_rides\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_40",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_41",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_42",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_43",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_44",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_45",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": false,
+          "after_ok": false
+        },
+        {
+          "id": "multiple_46",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"sort_list\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_47",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Parameter 'vector1' must be a JSON array/list, got str ('[3, 2, 1]').",
+          "retry_out": "{\"name\": \"cosine_similarity.calculate\", \"parameters\": {\"vector1\": \"[3, 2, 1]\", \"vector2\": \"[1, 2, 3]\"}}",
+          "base_ok": true,
+          "after_ok": true,
+          "detail": "match"
+        },
+        {
+          "id": "multiple_48",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['location', 'preferences'] for 'library.find_nearby'.",
+          "retry_out": "{\"name\": \"library.find_nearby\", \"parameters\": {\"location\": \"\", \"preferences\": [\"Disabled Access\", \"24 hours\"]}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "param location: '' not in ['New York City', 'NYC', 'New York City, NY']"
+        },
+        {
+          "id": "multiple_49",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_50",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"house_price_forecast\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_51",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"dice_roll_probability\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_52",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"currency_conversion\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_53",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "To fix the schema validation error, you need to ensure that the response is in the correct JSON format. Here's the corrected JSON object:\n\n```json\n{\"name\": \"linear_regression\", \"parameters\": {\"independent_var\": [\"interes",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "param independent_var: ['interest_rates', 'unemployment_rates'] not in [['interest rates', 'unemployment rates'], ['interest_rate', 'unemployment_rate'], ['interest rate', 'unemployment rate']]"
+        },
+        {
+          "id": "multiple_54",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_55",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_56",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Output is not a valid JSON object of the form {\"name\": ..., \"parameters\": {...}}.",
+          "retry_out": "{\"name\": \"avg_closing_price\", \"parameters\": {...}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "no call parsed"
+        },
+        {
+          "id": "multiple_57",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": true,
+          "after_ok": true
+        },
+        {
+          "id": "multiple_58",
+          "cat": "multiple",
+          "retry_triggered": false,
+          "base_ok": false,
+          "after_ok": false
+        },
+        {
+          "id": "multiple_59",
+          "cat": "multiple",
+          "retry_triggered": true,
+          "validator_error": "Missing required parameter(s) ['location', 'specialization'] for 'lawyer_finder'.",
+          "retry_out": "{\"name\": \"car_rental\", \"parameters\": {\"location\": \"\", \"car_type\": [\"sedan\"], \"fuel_type\": \"gas\"}}",
+          "base_ok": false,
+          "after_ok": false,
+          "detail": "name 'car_rental' not in GT"
+        }
+      ]
+    }
+  }
+}
