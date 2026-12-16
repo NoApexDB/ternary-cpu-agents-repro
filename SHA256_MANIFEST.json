@@ -1,10 +1,15 @@
 {
-  "count": 33,
+  "count": 34,
   "files": [
     {
       "path": ".gitattributes",
       "bytes": 8,
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 675,
+      "sha256": "bfd68147bbe06823c86a134d36dcec026ff9cfc875a73c2c201dcdff3e01d2a4"
     },
     {
       "path": "LICENSE",

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Local AI Agents on 1.58-Bit Ternary LLMs: Inference Diagnostics, CPU Efficiency, and Lightweight Routing"
+message: "If you use this reproducibility package, code, or raw benchmark artifacts, please cite it as below."
+type: software
+authors:
+  - family-names: "Chernov"
+    given-names: "Ramil"
+    affiliation: "Kazan Radio-Mechanical College, Kazan, Russia"
+repository-code: "https://github.com/NoApexDB/ternary-cpu-agents-repro"
+license: MIT
+version: "1.0.1"
+date-released: "2026-12-16"
+keywords:
+  - "BitNet"
+  - "ternary LLM"
+  - "1.58-bit quantization"
+  - "tool calling"
+  - "BFCL"
+  - "CPU inference"
+  - "energy efficiency"
+  - "AI agents"
