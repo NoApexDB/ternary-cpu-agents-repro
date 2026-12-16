@@ -1,5 +1,7 @@
 # Local AI Agents on 1.58-Bit Ternary LLMs: Inference Diagnostics, CPU Efficiency, and Lightweight Routing
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25298301.svg)](https://doi.org/10.5281/zenodo.25298301)
+
 Replication code, raw JSON artifacts, figures, and integrity manifests for the study on running autonomous tool-calling agents on consumer x86 CPUs using 1.58-bit ternary models (`BitNet-b1.58-2B-4T`, `Falcon-E 1B/3B`, `Falcon-E-1.2-3B-Exp`) compared against 4-bit dense `Q4_K_M` baselines (`Qwen2.5 1.5B/3B`, `Falcon3 1B/3B`).
 
 *(The full manuscript `.docx` is maintained separately for journal/conference submission; this repository hosts the complete reproduction guide, raw experiment logs, and plots.)*
