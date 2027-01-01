@@ -18,8 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6243,
-      "sha256": "4abffa4bb88c7a9060377a88f5b85bf86fa0449af1e1ed40d8610a2645ce0d11"
+      "bytes": 6492,
+      "sha256": "c2fa773d8b74654cf7aa31eafef5d6a15d08c13a4e6ae51f1453b0c20c0aa3d0"
     },
     {
       "path": "data/heldout_test_suite_30.json",
@@ -33,8 +33,8 @@
     },
     {
       "path": "docs/UPSTREAM_ISSUE_v2.md",
-      "bytes": 6443,
-      "sha256": "a433a99f0c5649046f1094abf0de74c7be843e8b5ebc11577ada38721fd2ec98"
+      "bytes": 6946,
+      "sha256": "c8ce86a67903cadffb9ea819d365cf2640dada5ea59f1c2162e9acabab23ea4d"
     },
     {
       "path": "figures/fig1_factorial.png",

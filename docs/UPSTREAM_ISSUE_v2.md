@@ -2,6 +2,8 @@
 
 ## Description
 
+> **Related upstream issues:** `microsoft/BitNet` **#588** and **#602** previously reported perplexity degradation (~99.8 vs. ~17.1) from the `LLM_FFN_SILU` vs. `LLM_FFN_RELU_SQR` mismatch, and **#684** reported the missing `tokenizer.ggml.pre` key in the official `BitNet-b1.58-2B-4T` GGUF. Both defects remain unresolved on `origin/main` (`0b341e582afb`). This report provides a controlled, SHA-256-verified tool-calling reproduction (0/10 → 10/10 valid JSON schemas) under aligned HF token IDs.
+
 In `microsoft/BitNet`, the C++ computational graph for BitNet architecture in `3rdparty/llama.cpp/src/models/bitnet.cpp` (line 133) configures gated FFN activation as `LLM_FFN_SILU`:
 
 ```cpp

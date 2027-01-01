@@ -12,9 +12,9 @@ Replication code, raw JSON artifacts, figures, and integrity manifests for the s
 
 1. **Root Cause of Tool-Calling Failure in `bitnet.cpp`:**
    - All 210 quantized tensors in `ggml-model-i2_s.gguf` match the HF checkpoint `{-1, 0, +1}` codes 100% (`paper_artifacts/all_210_tensors_weight_audit.json`).
-   - Failure (`S2 = 0/15`) was caused by two runtime/metadata bugs:
-     - **Graph bug:** `3rdparty/llama.cpp/src/models/bitnet.cpp:133` hardcodes `LLM_FFN_SILU` instead of `LLM_FFN_RELU_SQR` (verified open at `microsoft/BitNet` HEAD `0b341e582afb` on 2026-12-08; see `docs/UPSTREAM_ISSUE_v2.md`).
-     - **Pre-tokenizer mismatch:** `BitNet 2B` GGUF lacks `tokenizer.ggml.pre` (+39–43 tokens); official `Falcon-E 1B/3B` GGUFs crash on load with `unknown pre-tokenizer type: 'falcon_e'`, fixed via `--override-kv tokenizer.ggml.pre=str:falcon3` (20/20 exact HF token-ID parity).
+   - Failure (`S2 = 0/15`) was caused by two unresolved upstream runtime/metadata bugs (quantitatively isolated on agentic tool calling via a 2×2 factorial design):
+     - **Graph bug (`microsoft/BitNet` Issues #588, #602):** `3rdparty/llama.cpp/src/models/bitnet.cpp:133` hardcodes `LLM_FFN_SILU` instead of `LLM_FFN_RELU_SQR` (previously reported for perplexity degradation, still unpatched at `microsoft/BitNet` HEAD `0b341e582afb` on 2026-12-08; see `docs/UPSTREAM_ISSUE_v2.md` for tool-calling reproduction).
+     - **Pre-tokenizer mismatch (`microsoft/BitNet` Issue #684):** `BitNet 2B` GGUF lacks `tokenizer.ggml.pre` (+39–43 tokens); official `Falcon-E 1B/3B` GGUFs crash on load with `unknown pre-tokenizer type: 'falcon_e'`, fixed via `--override-kv tokenizer.ggml.pre=str:falcon3` (20/20 exact HF token-ID parity).
    - Fixing both raises `BitNet 2B` valid JSON schemas from **0/15 to 14/15** (tokenization contribution: 5/15 → 14/15, exact McNemar *p* = 0.0039) and reproduces PyTorch FP32 (18/20 = 18/20 on the 30-case challenge set).
 
 ![2x2 Factorial Experiment](figures/fig1_factorial.png)
